@@ -6,9 +6,9 @@ const USER_DATA = {
     name: "Eren Yahya Yöndeş",
     title: "Artificial Intelligence and Data Engineering Student at ITU",
     githubUsername: "yahyayondes", // Replace with your actual GitHub username
-    email: "eren.yondes@itu.edu.tr",
-    phone: "+90 555 123 45 67",
-    languages: ["Turkish (Native)", "English (Fluent)", "Python", "C++", "Flutter"],
+    email: "eyahyayondes12@gmail.com",
+    phone: "+90 555 068 25 12",
+    languages: ["Turkish (Native)", "English (Fluent)", "Python", "C/C++", "Flutter"],
     profileImage: "https://github.com/yahyayondes.png" // Automatically uses your GitHub picture
 };
 
