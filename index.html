@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eren Yahya Yondes</title>
+    <!-- Google Fonts for Space Theme -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic Background -->
+    <canvas id="space-canvas"></canvas>
+
+    <div class="cv-container">
+        <!-- Left Sidebar: Personal Info -->
+        <aside class="sidebar glass-card">
+            <img id="sidebar-image" src="" alt="Profile" class="profile-img">
+            <div class="profile-header">
+                <h1 id="sidebar-name">Loading...</h1>
+                <p id="sidebar-title">Loading...</p>
+            </div>
+            
+            <div class="info-block">
+                <h3>Contact Info</h3>
+                <p>📧 <a id="sidebar-email" href="#"></a></p>
+                <p>📱 <span id="sidebar-phone"></span></p>
+            </div>
+
+            <div class="info-block">
+                <h3>Languages</h3>
+                <ul id="sidebar-languages"></ul>
+            </div>
+        </aside>
+
+        <!-- Right Section: Projects -->
+        <main class="main-content">
+            <h2>Projects & Deployments</h2>
+            <div class="projects-grid" id="projects-container">
+                <!-- Projects injected via JS -->
+                <div class="loading">Scanning GitHub Sector...</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
